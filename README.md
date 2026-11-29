@@ -15,3 +15,6 @@ assets/logo.png is transparent. Store/icon files have platform-specific exports.
 
 ## Game guides
 /bingo/ and /dots-and-boxes/ explain the live 1.1.1 game rules with three accessible SVG illustrations each. They are explicitly illustrative, not exact screenshots or interactive games. Keep guide timers, lobby sizes, grid sizes and scoring aligned with shared game rules. Website SVGs add no app binary size.
+
+## Smart download routing
+Share https://cliczo.xyz/download (GitHub Pages resolves /download/). iPhone/iPad/iPod and iPad desktop mode automatically open the App Store. Desktop, unknown devices, preview bots and ?manual=1 keep the store-choice page. Android stays on its Coming soon notice until the public release; set androidAvailable in download/redirect.js to true after launch to enable both its Google Play button and automatic Android redirect. No tracking or device data is stored or sent by this routing script.
