@@ -4,7 +4,7 @@
   const stores = {
     ios: 'https://apps.apple.com/app/id6817493922',
     android: 'https://play.google.com/store/apps/details?id=com.cliczo.app',
-    androidAvailable: false,
+    androidAvailable: true,
   };
   const androidLink = document.getElementById('android-store');
   const androidLabel = document.getElementById('android-label');
